@@ -75,4 +75,4 @@ The slab spans 0.6 to 1.0 m in a 1.6 m vacuum domain. The model assumes prescrib
 - G. Mur, "Absorbing boundary conditions for the finite-difference approximation of the time-domain electromagnetic-field equations," IEEE Transactions on Electromagnetic Compatibility, EMC-23(4), 377–382, 1981. DOI: 10.1109/TEMC.1981.303970.
 - M. A. Lieberman and A. J. Lichtenberg, *Principles of Plasma Discharges and Materials Processing*, 2nd ed., Wiley, 2005.
 
-AI-assisted educational project: the nine experiments were run in Colab by the student, with an AI-assisted implementation. This repository consolidates and reruns those experiments, with a compiled loop for performance and reformatted figures. It is not a copy of the original notebook and should be reviewed, understood, and independently extended before being presented as personal research.
+
