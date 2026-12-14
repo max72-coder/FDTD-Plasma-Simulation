@@ -1,0 +1,5 @@
+case,S,wp_dx_over_c,criterion,peak_amplification,predicted_stable
+Vacuum S=.95,0.95,0,0.9025,3.2025072310832057,True
+Vacuum S=1.05,1.05,0,1.1025,1.4295466012020592e+33,False
+Plasma S=.90,0.9,0.8,0.9396000000000001,4.0688816159027645,True
+Plasma S=.95,0.95,0.8,1.0469,7.186488122673576e+22,False
